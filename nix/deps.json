@@ -1,13 +1,13 @@
 [
   {
-    "hash": "sha512-5CINIx/JuIO/VTXbfFtKV+eCzEwXGPcUJD1nnuTQDxx7oYHPcc+g3gJylBt1oKxXrAqhwR3Gxq4oTs4n21OCRQ==",
+    "hash": "sha512-UWWFcWhpjtV/A1EUBaIGqCghCIAZmKaJndjV2pHdv4M7Rz/mP+jGwaX5zApX6QYc1dz0CXLO0bkhovQGJI5Zhg==",
     "path": "node_modules/@effect/platform-bun",
-    "url": "https://registry.npmjs.org/@effect/platform-bun/-/platform-bun-4.1.6.tgz"
+    "url": "https://registry.npmjs.org/@effect/platform-bun/-/platform-bun-4.1.7.tgz"
   },
   {
-    "hash": "sha512-RWKHX5TEZet2KC/NlBu5prBkZT30m6h8YTSWfJM0wIw0BNMkfEzCuH6N5HOw8mUudclWp5z1XTzsZ7xg0h+6Qw==",
+    "hash": "sha512-EDnlB5zL6EW0ahVAeQAUtpuMHc/0yruMLKBsX3nC4Zn3PuG4McWv2A6Rvdk2OUSFM/OFTCclt3sKWNCvk3pEUw==",
     "path": "node_modules/@effect/platform-node-shared",
-    "url": "https://registry.npmjs.org/@effect/platform-node-shared/-/platform-node-shared-4.1.6.tgz"
+    "url": "https://registry.npmjs.org/@effect/platform-node-shared/-/platform-node-shared-4.1.7.tgz"
   },
   {
     "hash": "sha512-j+gKExEuLmKwvz3OgROXtrJ2UG2x8Ch2YZUxahh+s1F2HZ+wAceUNLkvy6zKCPVRkU++ZWQrdxsUeQXmcg4uoQ==",
@@ -65,9 +65,9 @@
     "url": "https://registry.npmjs.org/@types/ws/-/ws-8.18.2.tgz"
   },
   {
-    "hash": "sha512-P3CxMsdcSCle/7/FnPILd9GJkNqGtduKam2LX9Xsb8LoOjmeQ9Kmsuh16JwtIthaxLyiTCOzUUt+PZsXIohl+A==",
+    "hash": "sha512-8QUe2XO3auHF5r7+bfIDWxyXlLA0sso4Sia1QYP+vrYA7qb3sq1u2eJmhyXGmKc8yZ+TY2SNxPozeMdyKmWing==",
     "path": "node_modules/effect",
-    "url": "https://registry.npmjs.org/effect/-/effect-4.1.6.tgz"
+    "url": "https://registry.npmjs.org/effect/-/effect-4.1.7.tgz"
   },
   {
     "hash": "sha512-MI1qs7Lo4Syw0EOzUl0xjs2lsoeqFku44KpngfIduHBYvzm8h2+7K8YMQh1JtVVVrUvhLpNwqVi4DERegUJhPQ==",
