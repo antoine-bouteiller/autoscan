@@ -10,7 +10,7 @@
         "onnxruntime-web": "1.31.1",
       },
       "devDependencies": {
-        "@antoine-bouteiller/devkit": "0.5.0",
+        "@antoine-bouteiller/devkit": "0.5.2",
         "@effect/tsgo": "0.68.1",
         "@types/bun": "1.4.5",
       },
@@ -20,7 +20,7 @@
     "@effect/platform-node-shared": "4.1.7",
   },
   "packages": {
-    "@antoine-bouteiller/devkit": ["@antoine-bouteiller/devkit@0.5.0", "", { "dependencies": { "knip": "6.48.0", "oxlint": "1.93.0", "oxlint-tsgolint": "7.0.2006" }, "bin": { "devkit": "./dist/cli.js" } }, "sha512-GmAQg02IbhvjiNlk5Hj81jMZRXiX0fxXpF2H4KMu+ORwo/CKevQkO/xysxdE7sLSzzOfY7o/eId9WH+HlHGMsQ=="],
+    "@antoine-bouteiller/devkit": ["@antoine-bouteiller/devkit@0.5.2", "", { "dependencies": { "knip": "6.48.0", "oxlint": "1.93.0", "oxlint-tsgolint": "7.0.2006" }, "bin": { "devkit": "./dist/cli.js" } }, "sha512-JAd9cKEtu1Z7kKbaXmhGNsidjLLZ1d3QQZYUL81V2ou4OxzwWZQQ7U88H2BNSnAT7kez1k6IsOx7CyyBHgOL5g=="],
 
     "@effect/platform-bun": ["@effect/platform-bun@4.1.7", "", { "dependencies": { "@effect/platform-node-shared": "4.1.7" }, "peerDependencies": { "effect": "^4.1.7" } }, "sha512-UWWFcWhpjtV/A1EUBaIGqCghCIAZmKaJndjV2pHdv4M7Rz/mP+jGwaX5zApX6QYc1dz0CXLO0bkhovQGJI5Zhg=="],
 
