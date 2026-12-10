@@ -12,6 +12,9 @@
 
 </div>
 
+> [!WARNING]
+> Autoscan is deprecated and no longer maintained. It is replaced by [Armadarr](https://github.com/antoine-bouteiller/armadarr).
+
 Media automation for Radarr, Sonarr, Plex, TMDB, and Bazarr, built with Bun and Effect.
 
 ## Features
